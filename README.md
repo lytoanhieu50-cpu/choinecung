@@ -1,2 +1,0 @@
-# choinecung
-gamehieulam
